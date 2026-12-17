@@ -1,0 +1,45 @@
+# Local configuration and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+.envrc
+.my.cnf
+.mylogin.cnf
+.mysql_history
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Environments, caches and generated tooling files
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Editor, operating system and report scratch files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+~$*
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.log
+*~

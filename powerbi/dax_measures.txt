@@ -1,0 +1,21 @@
+// Add one measure per line. Format rates, margin, mean discount and premium as percentages.
+Opportunities = COUNTROWS(Deals)
+Wins = COALESCE(CALCULATE([Opportunities], KEEPFILTERS(Deals[outcome]="Won")),0)
+Losses = COALESCE(CALCULATE([Opportunities], KEEPFILTERS(Deals[outcome]="Lost")),0)
+Closed Bids = [Wins]+[Losses]
+Win Rate = DIVIDE([Wins],[Closed Bids])
+Loss Rate = DIVIDE([Losses],[Closed Bids])
+Won INR = CALCULATE(SUM(Deals[price]),KEEPFILTERS(Deals[outcome]="Won"))
+Lost INR = CALCULATE(SUM(Deals[price]),KEEPFILTERS(Deals[outcome]="Lost"))
+Average Deal = DIVIDE([Won INR],[Wins])
+Mean Days = AVERAGE(Deals[cycle_days])
+Mean Discount = CALCULATE(AVERAGE(Deals[discount]),KEEPFILTERS(Deals[outcome]<>"Open"))/100
+Quote Pairs = CALCULATE(COUNT(Deals[competitor_price]),KEEPFILTERS(Deals[outcome]<>"Open"))
+Coverage = DIVIDE([Quote Pairs],[Closed Bids])
+Premium = CALCULATE(AVERAGE(Deals[premium]),KEEPFILTERS(Deals[outcome]<>"Open"))/100
+Gross Profit = CALCULATE(SUMX(Deals,Deals[price]-Deals[cost]),KEEPFILTERS(Deals[outcome]="Won"))
+Gross Margin = DIVIDE([Gross Profit],[Won INR])
+Threat Rank = RANKX(ALLSELECTED(Deals[competitor]),[Win Rate],,ASC,Dense)
+Responses = COUNTROWS(Interviews)
+Potential Sales = CALCULATE(SUM(Deals[price]),Deals[reason]="Higher price",Deals[outcome]="Lost") * SELECTEDVALUE(Recovery[Value],3)/100 * (1-SELECTEDVALUE(Cut[Value],5)/100)
+Potential Profit = [Potential Sales] - CALCULATE(SUM(Deals[cost]),Deals[reason]="Higher price",Deals[outcome]="Lost") * SELECTEDVALUE(Recovery[Value],3)/100

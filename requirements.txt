@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+plotly
+openpyxl
+xlsxwriter
+python-pptx
+reportlab
+pymupdf
+nbformat
+nbclient
+ipykernel
+notebook
+playwright
+pytest

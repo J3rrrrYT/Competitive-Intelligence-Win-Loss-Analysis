@@ -1,0 +1,301 @@
+opportunity_id,source,pricing,service_rating,advantage,expectation,response
+S02815,Synthetic,Similar,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S04661,Synthetic,Similar,5,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S07729,Synthetic,Similar,4,Support,Define escalation times,The rollout took too long. Define escalation times.
+S03796,Synthetic,Similar,3,Support,Itemise fees,The fee fit our budget. Itemise fees.
+S09571,Synthetic,Similar,2,Speed,Define escalation times,The support plan was clear. Define escalation times.
+S09451,Synthetic,Above alternatives,2,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S00169,Synthetic,Above alternatives,5,Support,Define escalation times,The support plan lacked detail. Define escalation times.
+S05110,Synthetic,Below alternatives,3,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S01985,Synthetic,Above alternatives,4,Support,Define escalation times,The support plan was clear. Define escalation times.
+S01991,Synthetic,Similar,4,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S08011,Synthetic,Similar,1,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S04113,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S08084,Synthetic,Below alternatives,2,Expertise,Itemise fees,The fee fit our budget. Itemise fees.
+S03987,Synthetic,Below alternatives,3,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S02606,Synthetic,Below alternatives,5,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S00229,Synthetic,Similar,3,Support,Define escalation times,The demo missed our workflow. Define escalation times.
+S06350,Synthetic,Above alternatives,1,Price,Show sector references,The demo missed our workflow. Show sector references.
+S03587,Synthetic,Below alternatives,4,Support,Name a sponsor,We barely knew the team. Name a sponsor.
+S07432,Synthetic,Above alternatives,5,Speed,Commit to milestones,The rollout took too long. Commit to milestones.
+S03002,Synthetic,Similar,2,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S01174,Synthetic,Similar,4,Trust,Show sector references,The support plan lacked detail. Show sector references.
+S03459,Synthetic,Above alternatives,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S09175,Synthetic,Similar,3,Support,Itemise fees,The fee fit our budget. Itemise fees.
+S09802,Synthetic,Below alternatives,5,Speed,Define escalation times,The fee fit our budget. Define escalation times.
+S01176,Synthetic,Below alternatives,4,Speed,Define escalation times,The fee fit our budget. Define escalation times.
+S04309,Synthetic,Above alternatives,4,Trust,Show sector references,The demo missed our workflow. Show sector references.
+S02789,Synthetic,Similar,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S08102,Synthetic,Below alternatives,3,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S06366,Synthetic,Similar,4,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S04073,Synthetic,Below alternatives,2,Speed,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S00605,Synthetic,Similar,4,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S05045,Synthetic,Similar,3,Trust,Show sector references,The demo matched our workflow. Show sector references.
+S07052,Synthetic,Below alternatives,3,Trust,Name a sponsor,The support plan was clear. Name a sponsor.
+S09446,Synthetic,Above alternatives,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00870,Synthetic,Above alternatives,4,Price,Show sector references,The demo matched our workflow. Show sector references.
+S04347,Synthetic,Above alternatives,5,Expertise,Commit to milestones,The rollout was quick. Commit to milestones.
+S02910,Synthetic,Above alternatives,4,Price,Itemise fees,The fee fit our budget. Itemise fees.
+S02608,Synthetic,Above alternatives,5,Speed,Commit to milestones,The rollout took too long. Commit to milestones.
+S06665,Synthetic,Similar,4,Trust,Define escalation times,We barely knew the team. Define escalation times.
+S04134,Synthetic,Above alternatives,4,Trust,Show sector references,The demo missed our workflow. Show sector references.
+S06194,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00631,Synthetic,Similar,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S02679,Synthetic,Below alternatives,4,Speed,Show sector references,The demo matched our workflow. Show sector references.
+S03314,Synthetic,Similar,1,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S03533,Synthetic,Similar,4,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S08918,Synthetic,Above alternatives,4,Trust,Define escalation times,We barely knew the team. Define escalation times.
+S04060,Synthetic,Above alternatives,1,Support,Itemise fees,The demo missed our workflow. Itemise fees.
+S00830,Synthetic,Similar,5,Speed,Itemise fees,The fee exceeded our budget. Itemise fees.
+S04691,Synthetic,Above alternatives,2,Trust,Itemise fees,We knew the team. Itemise fees.
+S06463,Synthetic,Similar,4,Price,Itemise fees,We barely knew the team. Itemise fees.
+S02047,Synthetic,Similar,3,Speed,Name a sponsor,We knew the team. Name a sponsor.
+S07332,Synthetic,Above alternatives,5,Price,Name a sponsor,We knew the team. Name a sponsor.
+S00195,Synthetic,Similar,4,Support,Name a sponsor,We knew the team. Name a sponsor.
+S00837,Synthetic,Below alternatives,3,Expertise,Define escalation times,The support plan lacked detail. Define escalation times.
+S02886,Synthetic,Above alternatives,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S07294,Synthetic,Above alternatives,3,Support,Show sector references,The demo missed our workflow. Show sector references.
+S02723,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00977,Synthetic,Similar,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S05878,Synthetic,Above alternatives,2,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S02044,Synthetic,Above alternatives,4,Speed,Itemise fees,The demo matched our workflow. Itemise fees.
+S04479,Synthetic,Similar,4,Support,Define escalation times,The rollout took too long. Define escalation times.
+S03236,Synthetic,Above alternatives,4,Trust,Name a sponsor,The fee exceeded our budget. Name a sponsor.
+S07724,Synthetic,Above alternatives,3,Trust,Name a sponsor,The fee exceeded our budget. Name a sponsor.
+S07791,Synthetic,Above alternatives,2,Speed,Name a sponsor,We knew the team. Name a sponsor.
+S06433,Synthetic,Similar,4,Speed,Itemise fees,The fee exceeded our budget. Itemise fees.
+S01957,Synthetic,Above alternatives,4,Price,Commit to milestones,The rollout was quick. Commit to milestones.
+S05055,Synthetic,Below alternatives,5,Expertise,Name a sponsor,We barely knew the team. Name a sponsor.
+S00642,Synthetic,Similar,5,Trust,Show sector references,The demo matched our workflow. Show sector references.
+S01295,Synthetic,Similar,2,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S06358,Synthetic,Below alternatives,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S07739,Synthetic,Above alternatives,5,Support,Define escalation times,The fee exceeded our budget. Define escalation times.
+S02262,Synthetic,Similar,4,Speed,Name a sponsor,We knew the team. Name a sponsor.
+S09570,Synthetic,Below alternatives,4,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S00794,Synthetic,Above alternatives,4,Support,Name a sponsor,We barely knew the team. Name a sponsor.
+S00658,Synthetic,Above alternatives,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S09206,Synthetic,Below alternatives,3,Speed,Show sector references,The fee fit our budget. Show sector references.
+S04765,Synthetic,Similar,4,Trust,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00884,Synthetic,Above alternatives,2,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S03047,Synthetic,Similar,5,Price,Show sector references,The demo missed our workflow. Show sector references.
+S02790,Synthetic,Above alternatives,3,Price,Itemise fees,We knew the team. Itemise fees.
+S02893,Synthetic,Similar,4,Speed,Show sector references,The demo matched our workflow. Show sector references.
+S09168,Synthetic,Below alternatives,3,Speed,Itemise fees,We knew the team. Itemise fees.
+S04890,Synthetic,Similar,2,Speed,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S07080,Synthetic,Above alternatives,3,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S00609,Synthetic,Above alternatives,5,Expertise,Show sector references,The support plan was clear. Show sector references.
+S00555,Synthetic,Above alternatives,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S04551,Synthetic,Below alternatives,3,Support,Show sector references,The fee exceeded our budget. Show sector references.
+S02196,Synthetic,Above alternatives,4,Trust,Commit to milestones,The demo missed our workflow. Commit to milestones.
+S00182,Synthetic,Above alternatives,3,Price,Itemise fees,The demo matched our workflow. Itemise fees.
+S00420,Synthetic,Similar,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S01133,Synthetic,Above alternatives,5,Trust,Name a sponsor,The rollout was quick. Name a sponsor.
+S00971,Synthetic,Above alternatives,1,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S06812,Synthetic,Above alternatives,5,Support,Itemise fees,The fee exceeded our budget. Itemise fees.
+S04934,Synthetic,Below alternatives,2,Trust,Show sector references,The rollout was quick. Show sector references.
+S07658,Synthetic,Above alternatives,2,Expertise,Itemise fees,The fee exceeded our budget. Itemise fees.
+S01801,Synthetic,Above alternatives,3,Price,Name a sponsor,We knew the team. Name a sponsor.
+S09417,Synthetic,Similar,5,Support,Define escalation times,The support plan was clear. Define escalation times.
+S03428,Synthetic,Below alternatives,2,Expertise,Define escalation times,The demo missed our workflow. Define escalation times.
+S06506,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S06355,Synthetic,Below alternatives,3,Price,Itemise fees,The fee fit our budget. Itemise fees.
+S09853,Synthetic,Below alternatives,1,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S04158,Synthetic,Similar,3,Trust,Define escalation times,The rollout was quick. Define escalation times.
+S09485,Synthetic,Above alternatives,4,Expertise,Show sector references,The rollout was quick. Show sector references.
+S02377,Synthetic,Below alternatives,2,Speed,Show sector references,The demo matched our workflow. Show sector references.
+S01583,Synthetic,Above alternatives,4,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S03014,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S07650,Synthetic,Above alternatives,4,Price,Commit to milestones,The rollout took too long. Commit to milestones.
+S09367,Synthetic,Similar,3,Support,Show sector references,The demo matched our workflow. Show sector references.
+S00276,Synthetic,Below alternatives,2,Expertise,Define escalation times,We knew the team. Define escalation times.
+S09435,Synthetic,Similar,3,Expertise,Define escalation times,The support plan was clear. Define escalation times.
+S00616,Synthetic,Below alternatives,2,Trust,Define escalation times,The support plan lacked detail. Define escalation times.
+S05702,Synthetic,Below alternatives,3,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S03737,Synthetic,Below alternatives,5,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S00004,Synthetic,Similar,5,Support,Define escalation times,The support plan was clear. Define escalation times.
+S06498,Synthetic,Similar,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S02140,Synthetic,Above alternatives,3,Trust,Show sector references,We barely knew the team. Show sector references.
+S08289,Synthetic,Above alternatives,2,Speed,Commit to milestones,The rollout was quick. Commit to milestones.
+S06231,Synthetic,Below alternatives,3,Expertise,Define escalation times,The support plan was clear. Define escalation times.
+S07709,Synthetic,Below alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S01876,Synthetic,Above alternatives,5,Trust,Name a sponsor,The support plan lacked detail. Name a sponsor.
+S05753,Synthetic,Similar,4,Price,Define escalation times,The support plan was clear. Define escalation times.
+S03790,Synthetic,Similar,1,Speed,Name a sponsor,The fee fit our budget. Name a sponsor.
+S05686,Synthetic,Above alternatives,4,Expertise,Name a sponsor,We knew the team. Name a sponsor.
+S08101,Synthetic,Similar,2,Speed,Commit to milestones,The fee fit our budget. Commit to milestones.
+S06409,Synthetic,Similar,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S02446,Synthetic,Below alternatives,5,Price,Itemise fees,The support plan lacked detail. Itemise fees.
+S03887,Synthetic,Similar,5,Speed,Commit to milestones,We knew the team. Commit to milestones.
+S09738,Synthetic,Similar,2,Speed,Itemise fees,The rollout took too long. Itemise fees.
+S04959,Synthetic,Below alternatives,5,Expertise,Show sector references,We knew the team. Show sector references.
+S08467,Synthetic,Similar,5,Price,Show sector references,We knew the team. Show sector references.
+S01869,Synthetic,Similar,3,Trust,Itemise fees,We barely knew the team. Itemise fees.
+S07091,Synthetic,Similar,4,Price,Itemise fees,The demo missed our workflow. Itemise fees.
+S08508,Synthetic,Similar,4,Trust,Itemise fees,We barely knew the team. Itemise fees.
+S08885,Synthetic,Similar,5,Trust,Name a sponsor,The demo matched our workflow. Name a sponsor.
+S00648,Synthetic,Similar,4,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S02485,Synthetic,Above alternatives,2,Support,Define escalation times,The support plan was clear. Define escalation times.
+S08801,Synthetic,Below alternatives,2,Speed,Commit to milestones,We knew the team. Commit to milestones.
+S05005,Synthetic,Above alternatives,4,Trust,Itemise fees,We barely knew the team. Itemise fees.
+S09165,Synthetic,Above alternatives,5,Price,Show sector references,We knew the team. Show sector references.
+S01227,Synthetic,Below alternatives,1,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S09662,Synthetic,Similar,3,Expertise,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S07771,Synthetic,Below alternatives,4,Trust,Name a sponsor,The fee fit our budget. Name a sponsor.
+S07705,Synthetic,Above alternatives,5,Price,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S09181,Synthetic,Below alternatives,3,Expertise,Show sector references,The support plan lacked detail. Show sector references.
+S03306,Synthetic,Similar,4,Expertise,Show sector references,The rollout took too long. Show sector references.
+S07912,Synthetic,Similar,4,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S07206,Synthetic,Similar,4,Price,Itemise fees,We knew the team. Itemise fees.
+S07785,Synthetic,Below alternatives,5,Price,Itemise fees,The fee fit our budget. Itemise fees.
+S02216,Synthetic,Above alternatives,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S01887,Synthetic,Above alternatives,3,Speed,Show sector references,The demo matched our workflow. Show sector references.
+S05614,Synthetic,Similar,5,Expertise,Commit to milestones,The demo matched our workflow. Commit to milestones.
+S09650,Synthetic,Similar,4,Price,Name a sponsor,The support plan lacked detail. Name a sponsor.
+S02245,Synthetic,Above alternatives,4,Support,Name a sponsor,We barely knew the team. Name a sponsor.
+S05579,Synthetic,Above alternatives,5,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S04541,Synthetic,Above alternatives,1,Expertise,Show sector references,The rollout was quick. Show sector references.
+S09641,Synthetic,Above alternatives,4,Speed,Commit to milestones,The rollout was quick. Commit to milestones.
+S05983,Synthetic,Above alternatives,3,Trust,Commit to milestones,We barely knew the team. Commit to milestones.
+S03787,Synthetic,Similar,2,Trust,Define escalation times,The support plan was clear. Define escalation times.
+S02084,Synthetic,Below alternatives,4,Trust,Name a sponsor,The support plan was clear. Name a sponsor.
+S09672,Synthetic,Similar,3,Expertise,Itemise fees,The fee fit our budget. Itemise fees.
+S01495,Synthetic,Below alternatives,4,Expertise,Define escalation times,The fee fit our budget. Define escalation times.
+S04630,Synthetic,Above alternatives,3,Trust,Name a sponsor,The fee exceeded our budget. Name a sponsor.
+S08778,Synthetic,Similar,3,Speed,Name a sponsor,The rollout took too long. Name a sponsor.
+S03872,Synthetic,Above alternatives,3,Price,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S06278,Synthetic,Above alternatives,5,Trust,Show sector references,The rollout was quick. Show sector references.
+S06344,Synthetic,Above alternatives,4,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S02534,Synthetic,Above alternatives,5,Expertise,Show sector references,We barely knew the team. Show sector references.
+S09543,Synthetic,Similar,1,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S08800,Synthetic,Above alternatives,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00646,Synthetic,Above alternatives,4,Speed,Name a sponsor,We barely knew the team. Name a sponsor.
+S09621,Synthetic,Above alternatives,4,Price,Name a sponsor,We knew the team. Name a sponsor.
+S02609,Synthetic,Similar,2,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S05358,Synthetic,Similar,4,Speed,Itemise fees,The demo matched our workflow. Itemise fees.
+S00955,Synthetic,Similar,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S05132,Synthetic,Below alternatives,3,Expertise,Itemise fees,The rollout was quick. Itemise fees.
+S00653,Synthetic,Above alternatives,3,Price,Commit to milestones,The demo missed our workflow. Commit to milestones.
+S01069,Synthetic,Similar,4,Support,Commit to milestones,The demo missed our workflow. Commit to milestones.
+S00964,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S08729,Synthetic,Similar,4,Price,Itemise fees,The support plan lacked detail. Itemise fees.
+S08629,Synthetic,Below alternatives,5,Expertise,Name a sponsor,The demo missed our workflow. Name a sponsor.
+S06481,Synthetic,Above alternatives,5,Price,Itemise fees,The rollout took too long. Itemise fees.
+S08716,Synthetic,Above alternatives,3,Price,Name a sponsor,The rollout took too long. Name a sponsor.
+S09536,Synthetic,Similar,3,Trust,Name a sponsor,The demo missed our workflow. Name a sponsor.
+S06978,Synthetic,Similar,3,Price,Show sector references,The fee exceeded our budget. Show sector references.
+S02160,Synthetic,Above alternatives,1,Trust,Define escalation times,The rollout was quick. Define escalation times.
+S08952,Synthetic,Above alternatives,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S00335,Synthetic,Above alternatives,3,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S01685,Synthetic,Below alternatives,5,Speed,Commit to milestones,We barely knew the team. Commit to milestones.
+S09351,Synthetic,Similar,2,Expertise,Show sector references,The support plan lacked detail. Show sector references.
+S09787,Synthetic,Above alternatives,3,Support,Commit to milestones,The rollout took too long. Commit to milestones.
+S09456,Synthetic,Above alternatives,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S07383,Synthetic,Similar,4,Speed,Commit to milestones,The support plan was clear. Commit to milestones.
+S08730,Synthetic,Above alternatives,3,Price,Show sector references,The support plan lacked detail. Show sector references.
+S04906,Synthetic,Above alternatives,4,Price,Commit to milestones,The support plan was clear. Commit to milestones.
+S04481,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00310,Synthetic,Below alternatives,4,Expertise,Define escalation times,We knew the team. Define escalation times.
+S02430,Synthetic,Above alternatives,3,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S01434,Synthetic,Similar,4,Price,Commit to milestones,The support plan lacked detail. Commit to milestones.
+S02492,Synthetic,Below alternatives,3,Trust,Name a sponsor,The fee fit our budget. Name a sponsor.
+S06115,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S06307,Synthetic,Similar,5,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S08070,Synthetic,Above alternatives,3,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S05604,Synthetic,Above alternatives,4,Price,Itemise fees,We barely knew the team. Itemise fees.
+S05827,Synthetic,Above alternatives,2,Speed,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S01524,Synthetic,Above alternatives,3,Speed,Commit to milestones,The support plan lacked detail. Commit to milestones.
+S03018,Synthetic,Below alternatives,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S01232,Synthetic,Similar,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S05221,Synthetic,Above alternatives,2,Support,Define escalation times,The support plan was clear. Define escalation times.
+S01996,Synthetic,Above alternatives,3,Support,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S06052,Synthetic,Above alternatives,1,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S01464,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S09032,Synthetic,Similar,2,Support,Define escalation times,The support plan lacked detail. Define escalation times.
+S04939,Synthetic,Above alternatives,2,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S09866,Synthetic,Above alternatives,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S03223,Synthetic,Above alternatives,3,Price,Commit to milestones,The fee exceeded our budget. Commit to milestones.
+S00158,Synthetic,Similar,5,Price,Show sector references,The fee exceeded our budget. Show sector references.
+S03069,Synthetic,Above alternatives,4,Trust,Define escalation times,The support plan lacked detail. Define escalation times.
+S04664,Synthetic,Similar,3,Expertise,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00112,Synthetic,Above alternatives,4,Price,Show sector references,The demo matched our workflow. Show sector references.
+S03865,Synthetic,Similar,4,Speed,Commit to milestones,The rollout took too long. Commit to milestones.
+S00985,Synthetic,Above alternatives,4,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S04168,Synthetic,Similar,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S02693,Synthetic,Above alternatives,5,Price,Name a sponsor,We knew the team. Name a sponsor.
+S07522,Synthetic,Below alternatives,5,Speed,Commit to milestones,The fee fit our budget. Commit to milestones.
+S02408,Synthetic,Above alternatives,5,Support,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00709,Synthetic,Above alternatives,2,Price,Itemise fees,The support plan lacked detail. Itemise fees.
+S09377,Synthetic,Below alternatives,3,Expertise,Itemise fees,The fee fit our budget. Itemise fees.
+S00652,Synthetic,Above alternatives,4,Support,Commit to milestones,The rollout was quick. Commit to milestones.
+S04719,Synthetic,Above alternatives,5,Speed,Itemise fees,We knew the team. Itemise fees.
+S07118,Synthetic,Above alternatives,4,Price,Show sector references,The fee exceeded our budget. Show sector references.
+S05418,Synthetic,Above alternatives,4,Trust,Name a sponsor,The fee exceeded our budget. Name a sponsor.
+S01696,Synthetic,Below alternatives,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S03794,Synthetic,Similar,3,Expertise,Define escalation times,The support plan was clear. Define escalation times.
+S05313,Synthetic,Above alternatives,5,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S01341,Synthetic,Similar,1,Speed,Show sector references,The demo missed our workflow. Show sector references.
+S00705,Synthetic,Above alternatives,4,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S08848,Synthetic,Above alternatives,5,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S01704,Synthetic,Below alternatives,4,Expertise,Show sector references,We knew the team. Show sector references.
+S09818,Synthetic,Similar,3,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S02019,Synthetic,Similar,3,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S02929,Synthetic,Above alternatives,4,Expertise,Show sector references,We barely knew the team. Show sector references.
+S08100,Synthetic,Similar,5,Trust,Name a sponsor,We knew the team. Name a sponsor.
+S03303,Synthetic,Similar,5,Price,Commit to milestones,The rollout took too long. Commit to milestones.
+S06180,Synthetic,Similar,5,Trust,Show sector references,The support plan lacked detail. Show sector references.
+S00465,Synthetic,Above alternatives,3,Speed,Show sector references,The support plan was clear. Show sector references.
+S01618,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00774,Synthetic,Similar,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S08664,Synthetic,Similar,4,Price,Itemise fees,The support plan lacked detail. Itemise fees.
+S04000,Synthetic,Similar,2,Speed,Commit to milestones,The rollout took too long. Commit to milestones.
+S05350,Synthetic,Similar,3,Expertise,Itemise fees,The fee fit our budget. Itemise fees.
+S01545,Synthetic,Below alternatives,3,Support,Show sector references,The demo missed our workflow. Show sector references.
+S03916,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S04849,Synthetic,Below alternatives,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S00463,Synthetic,Below alternatives,2,Speed,Itemise fees,The fee fit our budget. Itemise fees.
+S05918,Synthetic,Below alternatives,3,Support,Define escalation times,We knew the team. Define escalation times.
+S01301,Synthetic,Similar,3,Speed,Commit to milestones,The demo missed our workflow. Commit to milestones.
+S09938,Synthetic,Above alternatives,2,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S00091,Synthetic,Above alternatives,5,Expertise,Show sector references,The support plan lacked detail. Show sector references.
+S04304,Synthetic,Below alternatives,3,Support,Define escalation times,The fee fit our budget. Define escalation times.
+S03860,Synthetic,Similar,5,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S06882,Synthetic,Above alternatives,3,Expertise,Show sector references,The fee exceeded our budget. Show sector references.
+S00087,Synthetic,Above alternatives,3,Price,Define escalation times,The support plan lacked detail. Define escalation times.
+S05927,Synthetic,Below alternatives,5,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S01140,Synthetic,Below alternatives,2,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S01724,Synthetic,Below alternatives,5,Price,Define escalation times,The support plan was clear. Define escalation times.
+S02218,Synthetic,Similar,2,Support,Define escalation times,The support plan lacked detail. Define escalation times.
+S03134,Synthetic,Below alternatives,3,Speed,Name a sponsor,We knew the team. Name a sponsor.
+S06118,Synthetic,Similar,3,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S02830,Synthetic,Above alternatives,3,Expertise,Commit to milestones,The rollout took too long. Commit to milestones.
+S00679,Synthetic,Similar,2,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S00391,Synthetic,Similar,3,Support,Show sector references,We knew the team. Show sector references.
+S02021,Synthetic,Below alternatives,4,Expertise,Show sector references,The demo matched our workflow. Show sector references.
+S04810,Synthetic,Similar,4,Support,Define escalation times,The support plan lacked detail. Define escalation times.
+S07176,Synthetic,Similar,2,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S07034,Synthetic,Similar,2,Price,Itemise fees,The fee fit our budget. Itemise fees.
+S02565,Synthetic,Below alternatives,4,Expertise,Show sector references,The demo missed our workflow. Show sector references.
+S03694,Synthetic,Below alternatives,2,Expertise,Show sector references,The fee fit our budget. Show sector references.
+S01922,Synthetic,Above alternatives,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S08825,Synthetic,Below alternatives,1,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S08598,Synthetic,Below alternatives,2,Trust,Commit to milestones,The rollout took too long. Commit to milestones.
+S09842,Synthetic,Similar,5,Price,Itemise fees,The demo matched our workflow. Itemise fees.
+S07180,Synthetic,Above alternatives,1,Price,Show sector references,We barely knew the team. Show sector references.
+S08839,Synthetic,Below alternatives,4,Price,Itemise fees,The demo missed our workflow. Itemise fees.
+S09936,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S07887,Synthetic,Below alternatives,3,Speed,Itemise fees,The fee exceeded our budget. Itemise fees.
+S03234,Synthetic,Similar,4,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S05407,Synthetic,Similar,2,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S00154,Synthetic,Similar,5,Price,Itemise fees,We barely knew the team. Itemise fees.
+S06066,Synthetic,Similar,4,Support,Itemise fees,The fee exceeded our budget. Itemise fees.
+S05444,Synthetic,Above alternatives,3,Support,Define escalation times,The demo missed our workflow. Define escalation times.
+S01622,Synthetic,Similar,4,Price,Itemise fees,We barely knew the team. Itemise fees.
+S05589,Synthetic,Above alternatives,2,Trust,Show sector references,The demo matched our workflow. Show sector references.
+S00035,Synthetic,Similar,4,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S07368,Synthetic,Similar,5,Expertise,Itemise fees,The demo matched our workflow. Itemise fees.
+S08672,Synthetic,Similar,2,Trust,Name a sponsor,We barely knew the team. Name a sponsor.
+S05386,Synthetic,Similar,3,Price,Commit to milestones,The rollout was quick. Commit to milestones.
+S02586,Synthetic,Above alternatives,3,Price,Show sector references,The demo matched our workflow. Show sector references.
+S01462,Synthetic,Above alternatives,3,Price,Itemise fees,The fee exceeded our budget. Itemise fees.
+S03504,Synthetic,Above alternatives,4,Support,Define escalation times,The support plan lacked detail. Define escalation times.
+S03490,Synthetic,Above alternatives,4,Support,Define escalation times,The rollout took too long. Define escalation times.
